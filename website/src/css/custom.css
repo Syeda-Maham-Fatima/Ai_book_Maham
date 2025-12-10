@@ -1,0 +1,1469 @@
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* Beautiful modern color scheme */
+:root {
+  --ifm-color-primary: #E4007C;
+  --ifm-color-primary-dark: #C10069;
+  --ifm-color-primary-darker: #A00057;
+  --ifm-color-primary-darkest: #810046;
+  --ifm-color-primary-light: #F9A8D4;
+  --ifm-color-primary-lighter: #FBCFE8;
+  --ifm-color-primary-lightest: #FCE7F3;
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(228, 0, 124, 0.1);
+  --ifm-background-color: #ffffff;
+  --ifm-font-family-base: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Dark mode with attractive colors */
+[data-theme='dark'] {
+  --ifm-color-primary: #F9A8D4;
+  --ifm-color-primary-dark: #E4007C;
+  --ifm-color-primary-darker: #C10069;
+  --ifm-color-primary-darkest: #A00057;
+  --ifm-color-primary-light: #FBCFE8;
+  --ifm-color-primary-lighter: #FCE7F3;
+  --ifm-color-primary-lightest: #FFF0F9;
+  --docusaurus-highlighted-code-line-bg: rgba(249, 168, 212, 0.15);
+  --ifm-background-color: #1a000e;
+  --ifm-background-surface-color: #2e0019;
+}
+
+/* Professional typography and spacing */
+article {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.markdown {
+  line-height: 1.6;
+  font-size: 1rem;
+}
+
+.markdown h1 {
+  margin-top: 32px;
+  margin-bottom: 24px;
+}
+
+.markdown h2 {
+  margin-top: 24px;
+  margin-bottom: 16px;
+}
+
+.markdown h3 {
+  margin-top: 16px;
+  margin-bottom: 12px;
+}
+
+.markdown p {
+  margin-bottom: 16px;
+}
+
+.markdown ul,
+.markdown ol {
+  margin-bottom: 16px;
+  padding-left: 24px;
+}
+
+.markdown li {
+  margin-bottom: 8px;
+}
+
+.markdown code {
+  font-size: 0.9em;
+  padding: 2px 6px;
+  border-radius: 3px;
+}
+
+.markdown pre {
+  margin-bottom: 24px;
+}
+
+.markdown table {
+  margin-bottom: 24px;
+}
+
+/* Code blocks */
+div[class^='codeBlockContainer'] {
+  margin-bottom: 24px;
+}
+
+/* ==== BEAUTIFUL HOMEPAGE ENHANCEMENTS ==== */
+
+/* Hero section with gradient background */
+.hero--primary {
+  background: linear-gradient(135deg, #E4007C 0%, #F9A8D4 100%);
+  color: white;
+  padding: 5rem 2rem !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero--primary::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  opacity: 0.3;
+}
+
+.hero__title {
+  font-size: 3rem !important;
+  font-weight: 800 !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  position: relative;
+  z-index: 1;
+}
+
+.hero__subtitle {
+  font-size: 1.5rem !important;
+  opacity: 0.95;
+  position: relative;
+  z-index: 1;
+  margin-top: 1rem;
+}
+
+/* Animated button */
+.button--secondary {
+  background: white !important;
+  color: #E4007C !important;
+  font-weight: 600 !important;
+  border: none !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 1;
+}
+
+.button--secondary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  color: #C10069 !important;
+}
+
+/* Beautiful cards */
+.card {
+  border: none !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07), 0 1px 3px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+  border-radius: 12px !important;
+  overflow: hidden;
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(228, 0, 124, 0.2), 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card__header {
+  background: linear-gradient(135deg, #E4007C 0%, #F9A8D4 100%);
+  color: white;
+  padding: 1.5rem !important;
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.card__body {
+  padding: 1.5rem !important;
+}
+
+.card__body p strong {
+  color: #E4007C;
+  font-size: 1.1rem;
+}
+
+.card__footer {
+  padding: 1rem 1.5rem !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.card__footer a {
+  color: #E4007C;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.card__footer a:hover {
+  color: #C10069;
+  transform: translateX(5px);
+  display: inline-block;
+}
+
+/* Dark mode card adjustments */
+[data-theme='dark'] .card {
+  background: #2e0019;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme='dark'] .card:hover {
+  box-shadow: 0 12px 24px rgba(249, 168, 212, 0.3);
+}
+
+[data-theme='dark'] .card__body p strong {
+  color: #F9A8D4;
+}
+
+[data-theme='dark'] .card__footer {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme='dark'] .card__footer a {
+  color: #F9A8D4;
+}
+
+/* Table of Contents heading */
+h2[style*="text-align: center"] {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #E4007C 0%, #F9A8D4 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 3rem !important;
+}
+
+/* Smooth animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.card {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.col:nth-child(1) .card { animation-delay: 0.1s; }
+.col:nth-child(2) .card { animation-delay: 0.2s; }
+.col:nth-child(3) .card { animation-delay: 0.3s; }
+.col:nth-child(4) .card { animation-delay: 0.4s; }
+.col:nth-child(5) .card { animation-delay: 0.5s; }
+.col:nth-child(6) .card { animation-delay: 0.6s; }
+
+/* ==== BOOK-LIKE READING EXPERIENCE ==== */
+
+/* Book-style page layout */
+.theme-doc-markdown {
+  background: var(--ifm-background-color);
+  padding: 3rem 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+}
+
+[data-theme='dark'] .theme-doc-markdown {
+  box-shadow: 0 0 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Book-style headings with decorative elements */
+.markdown h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  border-bottom: 3px solid #E4007C;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+  letter-spacing: -0.02em;
+}
+
+.markdown h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #E4007C;
+  margin-top: 3rem;
+  margin-bottom: 1.5rem;
+  padding-left: 1rem;
+  border-left: 4px solid #E4007C;
+}
+
+[data-theme='dark'] .markdown h2 {
+  color: #F9A8D4;
+  border-left-color: #F9A8D4;
+}
+
+.markdown h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #C10069;
+  margin-top: 2rem;
+}
+
+[data-theme='dark'] .markdown h3 {
+  color: #F9A8D4;
+}
+
+/* Beautiful blockquotes (for important notes) */
+.markdown blockquote {
+  background: linear-gradient(135deg, rgba(228, 0, 124, 0.1), rgba(249, 168, 212, 0.1));
+  border-left: 4px solid #E4007C;
+  padding: 1.5rem;
+  margin: 2rem 0;
+  border-radius: 8px;
+  font-style: italic;
+}
+
+/* Code blocks with book styling */
+.markdown pre {
+  background: #FFF0F9 !important;
+  border: 1px solid #FCE7F3;
+  border-radius: 8px;
+  padding: 1.5rem !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+[data-theme='dark'] .markdown pre {
+  background: #1a000e !important;
+  border-color: #2e0019;
+}
+
+/* Table styling */
+.markdown table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.markdown th {
+  background: linear-gradient(135deg, #E4007C 0%, #F9A8D4 100%);
+  color: white;
+  font-weight: 600;
+  padding: 1rem;
+}
+
+.markdown td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #FCE7F3;
+}
+
+[data-theme='dark'] .markdown td {
+  border-bottom-color: #2e0019;
+}
+
+/* Lists with better spacing */
+.markdown ul li,
+.markdown ol li {
+  margin-bottom: 0.75rem;
+  line-height: 1.8;
+}
+
+/* Emphasis and strong text */
+.markdown strong {
+  color: #E4007C;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .markdown strong {
+  color: #F9A8D4;
+}
+
+/* ==== MOBILE RESPONSIVE DESIGN ==== */
+
+@media (max-width: 996px) {
+  .theme-doc-markdown {
+    padding: 2rem 1.5rem;
+  }
+
+  .markdown h1 {
+    font-size: 2rem;
+  }
+
+  .markdown h2 {
+    font-size: 1.5rem;
+  }
+
+  .markdown h3 {
+    font-size: 1.2rem;
+  }
+
+  .hero__title {
+    font-size: 2rem !important;
+  }
+
+  .hero__subtitle {
+    font-size: 1.2rem !important;
+  }
+
+  .hero--primary {
+    padding: 3rem 1.5rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .theme-doc-markdown {
+    padding: 1.5rem 1rem;
+  }
+
+  .markdown h1 {
+    font-size: 1.75rem;
+  }
+
+  .markdown h2 {
+    font-size: 1.3rem;
+    padding-left: 0.75rem;
+  }
+
+  .markdown h3 {
+    font-size: 1.1rem;
+  }
+
+  .hero__title {
+    font-size: 1.75rem !important;
+  }
+
+  .hero__subtitle {
+    font-size: 1rem !important;
+  }
+
+  .card__header {
+    font-size: 1.2rem !important;
+    padding: 1rem !important;
+  }
+
+  .card__body {
+    padding: 1rem !important;
+  }
+}
+
+/* ==== ENHANCED CHATBOT STYLES ==== */
+
+.chatbot-icon {
+  position: fixed !important;
+  bottom: 2rem !important;
+  right: 2rem !important;
+  width: 65px !important;
+  height: 65px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(135deg, #E4007C 0%, #F9A8D4 100%) !important;
+  border: none !important;
+  box-shadow: 0 8px 25px rgba(228, 0, 124, 0.4) !important;
+  cursor: pointer !important;
+  color: white !important;
+  font-size: 28px !important;
+  z-index: 9999 !important;
+  transition: all 0.3s ease !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  animation: pulse 2s infinite !important;
+}
+
+.chatbot-icon:hover {
+  transform: scale(1.1) !important;
+  box-shadow: 0 12px 35px rgba(228, 0, 124, 0.6) !important;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    box-shadow: 0 8px 25px rgba(228, 0, 124, 0.4);
+  }
+  50% {
+    box-shadow: 0 8px 35px rgba(228, 0, 124, 0.6);
+  }
+}
+
+@media (max-width: 576px) {
+  .chatbot-icon {
+    width: 55px !important;
+    height: 55px !important;
+    bottom: 1.5rem !important;
+    right: 1.5rem !important;
+    font-size: 24px !important;
+  }
+}
+
+/* ========================================
+   LIGHTER FONTS & ENHANCED READABILITY
+   ======================================== */
+
+/* Make all body text lighter and more readable */
+body {
+  color: #475569 !important; /* Softer than black */
+}
+
+/* Headings with lighter colors */
+h1, h2, h3, h4, h5, h6 {
+  color: #E4007C !important; /* Beautiful pink */
+  font-weight: 700 !important;
+}
+
+/* Paragraph text */
+p, li, td {
+  color: #64748b !important; /* Light slate gray */
+  line-height: 1.8 !important; /* Better readability */
+}
+
+/* Links */
+a {
+  color: #E4007C !important;
+  transition: all 0.3s ease !important;
+}
+
+a:hover {
+  color: #C10069 !important;
+  transform: translateX(3px) !important;
+  display: inline-block !important;
+}
+
+/* Code blocks */
+code {
+  color: #E4007C !important;
+  background: rgba(228, 0, 124, 0.1) !important;
+  padding: 0.2em 0.4em !important;
+  border-radius: 4px !important;
+}
+
+/* ========================================
+   MAGICAL EFFECTS & ANIMATIONS
+   ======================================== */
+
+/* Floating particle background */
+.hero--primary::after {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.2) 2px, transparent 2px),
+    radial-gradient(circle, rgba(255, 255, 255, 0.15) 1px, transparent 1px) !important;
+  background-size: 60px 60px, 40px 40px !important;
+  background-position: 0 0, 30px 30px !important;
+  animation: particles 30s linear infinite !important;
+  pointer-events: none !important;
+}
+
+@keyframes particles {
+  0% { transform: translateY(0); opacity: 0.5; }
+  100% { transform: translateY(-100px); opacity: 0; }
+}
+
+/* Glowing text effect on hover */
+.hero__title:hover {
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.8),
+               0 0 40px rgba(228, 0, 124, 0.6),
+               0 0 60px rgba(249, 168, 212, 0.4) !important;
+  animation: glow-pulse 1.5s ease-in-out infinite !important;
+}
+
+@keyframes glow-pulse {
+  0%, 100% {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.8),
+                 0 0 40px rgba(228, 0, 124, 0.6),
+                 0 0 60px rgba(249, 168, 212, 0.4);
+  }
+  50% {
+    text-shadow: 0 0 30px rgba(255, 255, 255, 1),
+                 0 0 60px rgba(228, 0, 124, 0.8),
+                 0 0 90px rgba(249, 168, 212, 0.6);
+  }
+}
+
+/* Card entrance animations - staggered */
+.card:nth-child(1) {
+  animation: slideInUp 0.6s ease-out 0.1s both !important;
+}
+
+.card:nth-child(2) {
+  animation: slideInUp 0.6s ease-out 0.2s both !important;
+}
+
+.card:nth-child(3) {
+  animation: slideInUp 0.6s ease-out 0.3s both !important;
+}
+
+.card:nth-child(4) {
+  animation: slideInUp 0.6s ease-out 0.4s both !important;
+}
+
+.card:nth-child(5) {
+  animation: slideInUp 0.6s ease-out 0.5s both !important;
+}
+
+.card:nth-child(6) {
+  animation: slideInUp 0.6s ease-out 0.6s both !important;
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px) scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Shimmer effect on card headers */
+.card__header {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.card__header::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -50% !important;
+  left: -50% !important;
+  width: 200% !important;
+  height: 200% !important;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.3),
+    transparent
+  ) !important;
+  transform: rotate(45deg) !important;
+  animation: shimmer 3s infinite !important;
+}
+
+@keyframes shimmer {
+  0% { transform: translateX(-100%) rotate(45deg); }
+  100% { transform: translateX(100%) rotate(45deg); }
+}
+
+/* Button ripple effect */
+.button--secondary {
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.button--secondary::after {
+  content: '' !important;
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  width: 0 !important;
+  height: 0 !important;
+  border-radius: 50% !important;
+  background: rgba(255, 255, 255, 0.5) !important;
+  transform: translate(-50%, -50%) !important;
+  transition: width 0.6s, height 0.6s !important;
+}
+
+.button--secondary:hover::after {
+  width: 300px !important;
+  height: 300px !important;
+}
+
+/* Floating animation for chatbot */
+.chatbot-icon {
+  animation: float-bob 3s ease-in-out infinite,
+             pulse-glow 2.5s ease-in-out infinite !important;
+}
+
+@keyframes float-bob {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 8px 25px rgba(228, 0, 124, 0.4),
+                0 0 0 0 rgba(228, 0, 124, 0.7);
+  }
+  50% {
+    box-shadow: 0 12px 40px rgba(228, 0, 124, 0.6),
+                0 0 0 20px rgba(228, 0, 124, 0);
+  }
+}
+
+/* Parallax scroll effect for hero */
+@media (prefers-reduced-motion: no-preference) {
+  .hero--primary {
+    transition: transform 0.1s ease-out !important;
+  }
+}
+
+/* Gradient text animation */
+@keyframes gradient-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.hero__subtitle {
+  background: linear-gradient(
+    90deg,
+    #ffffff,
+    #FFF0F9,
+    #ffffff
+  ) !important;
+  background-size: 200% auto !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  background-clip: text !important;
+  animation: gradient-shift 5s ease infinite !important;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth !important;
+}
+
+/* Enhanced focus states for accessibility */
+a:focus, button:focus {
+  outline: 3px solid rgba(228, 0, 124, 0.5) !important;
+  outline-offset: 4px !important;
+  border-radius: 4px !important;
+}
+
+/* Card shadow intensification on hover */
+.card:hover {
+  box-shadow:
+    0 20px 60px rgba(228, 0, 124, 0.3),
+    0 0 100px rgba(249, 168, 212, 0.2),
+    inset 0 -5px 15px rgba(228, 0, 124, 0.1) !important;
+}
+
+/* Navbar glass effect */
+.navbar {
+  backdrop-filter: blur(10px) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+[data-theme='dark'] .navbar {
+  background: rgba(26, 0, 14, 0.95) !important;
+}
+
+/* Page transitions */
+main {
+  animation: fadeIn 0.5s ease-in !important;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Sidebar book-like navigation */
+.theme-doc-sidebar-menu {
+  padding: 1rem;
+}
+
+.theme-doc-sidebar-item-link {
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.theme-doc-sidebar-item-link:hover {
+  background: rgba(228, 0, 124, 0.1);
+  padding-left: 1.5rem;
+}
+
+.theme-doc-sidebar-item-link-level-1 {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+/* Print-friendly styles */
+@media print {
+  .theme-doc-markdown {
+    box-shadow: none;
+    max-width: 100%;
+  }
+
+  .chatbot-icon {
+    display: none !important;
+  }
+
+  .navbar {
+    display: none !important;
+  }
+
+  .theme-doc-sidebar-container {
+    display: none !important;
+  }
+}
+
+/* ============================================
+   EXTREME 3D EFFECTS - NEXT LEVEL UI
+   ============================================ */
+
+/* 3D Perspective Container */
+html {
+  perspective: 1200px !important;
+}
+
+body {
+  transform-style: preserve-3d !important;
+}
+
+/* INSANE 3D HERO with Floating Elements */
+.hero--primary {
+  transform-style: preserve-3d !important;
+  animation: hero-float 6s ease-in-out infinite !important;
+}
+
+@keyframes hero-float {
+  0%, 100% {
+    transform: translateZ(0px) rotateX(0deg);
+  }
+  50% {
+    transform: translateZ(30px) rotateX(2deg);
+  }
+}
+
+/* Floating 3D Geometric Shapes in Background */
+.hero--primary::after {
+  content: '' !important;
+  position: absolute !important;
+  width: 100% !important;
+  height: 100% !important;
+  background-image:
+    linear-gradient(30deg, transparent 40%, rgba(255,255,255,0.1) 50%, transparent 60%),
+    radial-gradient(circle at 20% 30%, rgba(255,255,255,0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(255,255,255,0.1) 0%, transparent 50%) !important;
+  animation: geometric-shift 15s ease-in-out infinite !important;
+  pointer-events: none !important;
+}
+
+@keyframes geometric-shift {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    opacity: 0.6;
+  }
+  50% {
+    transform: scale(1.1) rotate(5deg);
+    opacity: 0.9;
+  }
+}
+
+/* MEGA 3D CARDS with Perspective */
+.card {
+  transform-style: preserve-3d !important;
+  perspective: 1000px !important;
+  position: relative !important;
+  will-change: transform !important;
+}
+
+.card:hover {
+  transform: translateY(-30px) translateZ(50px) rotateX(10deg) rotateY(-5deg) scale(1.05) !important;
+  box-shadow:
+    0 50px 100px rgba(228, 0, 124, 0.6),
+    0 0 150px rgba(249, 168, 212, 0.4),
+    inset 0 0 50px rgba(255, 255, 255, 0.1) !important;
+  animation: card-glow 2s ease-in-out infinite !important;
+}
+
+@keyframes card-glow {
+  0%, 100% {
+    box-shadow:
+      0 50px 100px rgba(228, 0, 124, 0.6),
+      0 0 150px rgba(249, 168, 212, 0.4);
+  }
+  50% {
+    box-shadow:
+      0 60px 120px rgba(228, 0, 124, 0.8),
+      0 0 200px rgba(249, 168, 212, 0.6);
+  }
+}
+
+/* 3D Layered Card Header */
+.card__header {
+  transform: translateZ(60px) !important;
+  position: relative !important;
+  z-index: 3 !important;
+  text-shadow: 0 10px 30px rgba(0,0,0,0.5) !important;
+}
+
+.card__body {
+  transform: translateZ(30px) !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.card__footer {
+  transform: translateZ(20px) !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
+/* Holographic Effect on Cards */
+.card::after {
+  content: '' !important;
+  position: absolute !important;
+  top: -50% !important;
+  left: -50% !important;
+  width: 200% !important;
+  height: 200% !important;
+  background: linear-gradient(
+    45deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.1) 50%,
+    transparent 70%
+  ) !important;
+  transform: translateZ(-10px) !important;
+  animation: holographic 8s linear infinite !important;
+  opacity: 0 !important;
+  transition: opacity 0.6s !important;
+}
+
+.card:hover::after {
+  opacity: 1 !important;
+}
+
+@keyframes holographic {
+  0% {
+    transform: translateZ(-10px) translateX(-100%) translateY(-100%) rotate(0deg);
+  }
+  100% {
+    transform: translateZ(-10px) translateX(100%) translateY(100%) rotate(360deg);
+  }
+}
+
+/* Ultra 3D Button */
+.button--secondary {
+  transform-style: preserve-3d !important;
+  position: relative !important;
+}
+
+.button--secondary::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 10px !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: linear-gradient(135deg, rgba(228, 0, 124, 0.5), rgba(249, 168, 212, 0.5)) !important;
+  border-radius: 50px !important;
+  transform: translateZ(-20px) !important;
+  transition: all 0.4s !important;
+  filter: blur(15px) !important;
+}
+
+.button--secondary:hover::before {
+  transform: translateZ(-40px) scale(1.2) !important;
+  opacity: 0.8 !important;
+}
+
+/* Floating Animation for Everything */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) translateZ(0px);
+  }
+  50% {
+    transform: translateY(-20px) translateZ(20px);
+  }
+}
+
+.card:nth-child(1) { animation: float 6s ease-in-out infinite !important; }
+.card:nth-child(2) { animation: float 7s ease-in-out infinite 0.5s !important; }
+.card:nth-child(3) { animation: float 6.5s ease-in-out infinite 1s !important; }
+.card:nth-child(4) { animation: float 7.5s ease-in-out infinite 1.5s !important; }
+.card:nth-child(5) { animation: float 6.8s ease-in-out infinite 2s !important; }
+.card:nth-child(6) { animation: float 7.2s ease-in-out infinite 2.5s !important;
+}
+
+/* 3D Tilt Effect on Mouse Move */
+.card {
+  transition: transform 0.3s ease-out !important;
+}
+
+/* Neon Glow Text Effect */
+.hero__title {
+  position: relative !important;
+  text-shadow:
+    0 0 10px rgba(255, 255, 255, 0.8),
+    0 0 20px rgba(255, 255, 255, 0.6),
+    0 0 30px rgba(228, 0, 124, 0.8),
+    0 0 40px rgba(228, 0, 124, 0.6),
+    0 0 70px rgba(249, 168, 212, 0.4),
+    0 0 100px rgba(249, 168, 212, 0.2) !important;
+  animation: neon-flicker 3s ease-in-out infinite !important;
+}
+
+@keyframes neon-flicker {
+  0%, 100% {
+    text-shadow:
+      0 0 10px rgba(255, 255, 255, 0.8),
+      0 0 20px rgba(255, 255, 255, 0.6),
+      0 0 30px rgba(228, 0, 124, 0.8),
+      0 0 70px rgba(249, 168, 212, 0.4);
+  }
+  50% {
+    text-shadow:
+      0 0 20px rgba(255, 255, 255, 1),
+      0 0 40px rgba(228, 0, 124, 1),
+      0 0 60px rgba(228, 0, 124, 0.8),
+      0 0 100px rgba(249, 168, 212, 0.6),
+      0 0 150px rgba(249, 168, 212, 0.4);
+  }
+}
+
+/* Laser Border Effect */
+.card {
+  border: 2px solid transparent !important;
+  background-clip: padding-box !important;
+  position: relative !important;
+}
+
+.card::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -2px !important;
+  left: -2px !important;
+  right: -2px !important;
+  bottom: -2px !important;
+  background: linear-gradient(45deg, #E4007C, #F9A8D4, #FCE7F3, #E4007C) !important;
+  border-radius: 25px !important;
+  opacity: 0 !important;
+  transition: opacity 0.6s !important;
+  z-index: -1 !important;
+  background-size: 300% 300% !important;
+  animation: gradient-rotate 4s ease infinite !important;
+}
+
+.card:hover::before {
+  opacity: 1 !important;
+}
+
+@keyframes gradient-rotate {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Glitch Effect on Hover */
+@keyframes glitch {
+  0% {
+    transform: translate(0);
+  }
+  20% {
+    transform: translate(-2px, 2px);
+  }
+  40% {
+    transform: translate(-2px, -2px);
+  }
+  60% {
+    transform: translate(2px, 2px);
+  }
+  80% {
+    transform: translate(2px, -2px);
+  }
+  100% {
+    transform: translate(0);
+  }
+}
+
+/* Particle System Background */
+.hero--primary {
+  overflow: hidden !important;
+}
+
+/* Glass Morphism Effect */
+.navbar {
+  background: rgba(255, 255, 255, 0.05) !important;
+  backdrop-filter: blur(30px) saturate(180%) !important;
+  -webkit-backdrop-filter: blur(30px) saturate(180%) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1) !important;
+}
+
+[data-theme='dark'] .navbar {
+  background: rgba(26, 0, 14, 0.7) !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Ultra Smooth Scrolling */
+* {
+  scroll-behavior: smooth !important;
+}
+
+/* Depth of Field Effect */
+body {
+  animation: subtle-breathe 8s ease-in-out infinite !important;
+}
+
+@keyframes subtle-breathe {
+  0%, 100% {
+    filter: blur(0px);
+  }
+  50% {
+    filter: blur(0.3px);
+  }
+}
+
+/* Parallax Layers */
+.hero__title, .hero__subtitle, .button--secondary {
+  will-change: transform !important;
+  transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1) !important;
+}
+
+/* Rainbow Holographic Chatbot */
+.chatbot-icon {
+  background: linear-gradient(
+    135deg,
+    #E4007C 0%,
+    #F9A8D4 25%,
+    #FCE7F3 50%,
+    #F9A8D4 75%,
+    #E4007C 100%
+  ) !important;
+  background-size: 400% 400% !important;
+  animation: rainbow-shift 6s ease infinite, mega-pulse 2.5s ease-in-out infinite !important;
+  box-shadow:
+    0 0 40px rgba(228, 0, 124, 0.8),
+    0 0 80px rgba(249, 168, 212, 0.6),
+    0 0 120px rgba(252, 231, 243, 0.4),
+    inset 0 0 20px rgba(255, 255, 255, 0.2) !important;
+  border: 3px solid rgba(255, 255, 255, 0.5) !important;
+}
+
+@keyframes rainbow-shift {
+  0%, 100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+@keyframes mega-pulse {
+  0%, 100% {
+    transform: scale(1) rotate(0deg);
+    box-shadow:
+      0 0 40px rgba(228, 0, 124, 0.8),
+      0 0 80px rgba(249, 168, 212, 0.6),
+      0 0 0 0 rgba(228, 0, 124, 0);
+  }
+  50% {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow:
+      0 0 60px rgba(228, 0, 124, 1),
+      0 0 120px rgba(249, 168, 212, 0.8),
+      0 0 0 40px rgba(228, 0, 124, 0);
+  }
+}
+
+.chatbot-icon:hover {
+  transform: scale(1.3) rotate(360deg) translateZ(50px) !important;
+  animation: rainbow-shift 2s ease infinite, spin-3d 1s ease-in-out !important;
+}
+
+@keyframes spin-3d {
+  0% {
+    transform: scale(1.3) rotate3d(0, 0, 1, 0deg);
+  }
+  100% {
+    transform: scale(1.3) rotate3d(0, 1, 1, 360deg);
+  }
+}
+
+/* ============================================
+   ULTRA MODERN UI - OVERWRITES ALL PREVIOUS
+   ============================================ */
+
+/* STUNNING GRADIENT HERO */
+.hero--primary {
+  background: linear-gradient(135deg, #E4007C 0%, #F9A8D4 50%, #FCE7F3 100%) !important;
+  min-height: 65vh !important;
+  display: flex !important;
+  align-items: center !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.hero--primary::before {
+  content: '' !important;
+  position: absolute !important;
+  top: -50% !important;
+  left: -50% !important;
+  width: 200% !important;
+  height: 200% !important;
+  background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px) !important;
+  background-size: 50px 50px !important;
+  animation: slide 20s linear infinite !important;
+}
+
+@keyframes slide {
+  0% { transform: translate(0, 0); }
+  100% { transform: translate(50px, 50px); }
+}
+
+.hero__title {
+  font-size: 4.5rem !important;
+  font-weight: 900 !important;
+  text-shadow: 0 5px 30px rgba(0,0,0,0.4) !important;
+  letter-spacing: -3px !important;
+  animation: fadeInScale 1s ease-out !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.8) translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.hero__subtitle {
+  font-size: 2rem !important;
+  font-weight: 300 !important;
+  margin-top: 1.5rem !important;
+  animation: fadeInUp 1s ease-out 0.3s both !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+.button--secondary {
+  background: white !important;
+  color: #E4007C !important;
+  font-size: 1.3rem !important;
+  padding: 1.2rem 3.5rem !important;
+  border-radius: 50px !important;
+  font-weight: 800 !important;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.4) !important;
+  transition: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55) !important;
+  animation: bounceIn 1s ease-out 0.6s both !important;
+  position: relative !important;
+  z-index: 2 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.button--secondary:hover {
+  transform: scale(1.15) translateY(-8px) rotate(2deg) !important;
+  box-shadow: 0 20px 60px rgba(228, 0, 124, 0.6) !important;
+  background: linear-gradient(135deg, #ffffff 0%, #FFF0F9 100%) !important;
+}
+
+/* GORGEOUS 3D CARDS */
+.card {
+  background: white !important;
+  border: none !important;
+  border-radius: 25px !important;
+  overflow: hidden !important;
+  transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1) !important;
+  box-shadow: 0 15px 50px rgba(0,0,0,0.12) !important;
+  transform-style: preserve-3d !important;
+  position: relative !important;
+}
+
+.card::before {
+  content: '' !important;
+  position: absolute !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: linear-gradient(135deg, rgba(228, 0, 124, 0.1) 0%, transparent 100%) !important;
+  opacity: 0 !important;
+  transition: opacity 0.6s !important;
+}
+
+.card:hover::before {
+  opacity: 1 !important;
+}
+
+.card:hover {
+  transform: translateY(-20px) scale(1.03) rotateX(5deg) !important;
+  box-shadow: 0 30px 80px rgba(228, 0, 124, 0.5) !important;
+}
+
+.card__header {
+  background: linear-gradient(135deg, #E4007C 0%, #F9A8D4 100%) !important;
+  padding: 2.5rem !important;
+  font-size: 2.2rem !important;
+  color: white !important;
+  font-weight: 900 !important;
+  text-align: center !important;
+  position: relative !important;
+  overflow: hidden !important;
+}
+
+.card__header::after {
+  content: '' !important;
+  position: absolute !important;
+  top: 50% !important;
+  left: 50% !important;
+  width: 100px !important;
+  height: 100px !important;
+  background: radial-gradient(circle, rgba(255,255,255,0.2), transparent) !important;
+  transform: translate(-50%, -50%) scale(0) !important;
+  transition: transform 0.6s !important;
+}
+
+.card:hover .card__header::after {
+  transform: translate(-50%, -50%) scale(6) !important;
+}
+
+.card__body {
+  padding: 2.5rem !important;
+  min-height: 200px !important;
+  background: linear-gradient(135deg, #ffffff 0%, #FFF0F9 100%) !important;
+}
+
+.card__body strong {
+  font-size: 1.6rem !important;
+  color: #E4007C !important;
+  display: block !important;
+  margin-bottom: 1.2rem !important;
+  font-weight: 800 !important;
+}
+
+.card__footer {
+  padding: 2rem 2.5rem !important;
+  background: rgba(228, 0, 124, 0.08) !important;
+}
+
+.card__footer a {
+  color: #E4007C !important;
+  font-weight: 800 !important;
+  font-size: 1.2rem !important;
+  text-decoration: none !important;
+  transition: all 0.4s ease !important;
+  position: relative !important;
+  display: inline-block !important;
+}
+
+.card__footer a::after {
+  content: '→' !important;
+  margin-left: 8px !important;
+  transition: margin-left 0.4s ease !important;
+}
+
+.card__footer a:hover {
+  color: #C10069 !important;
+}
+
+.card__footer a:hover::after {
+  margin-left: 15px !important;
+}
+
+/* GLOWING PULSING CHATBOT */
+.chatbot-icon {
+  position: fixed !important;
+  bottom: 35px !important;
+  right: 35px !important;
+  width: 75px !important;
+  height: 75px !important;
+  border-radius: 50% !important;
+  background: linear-gradient(135deg, #E4007C 0%, #F9A8D4 100%) !important;
+  box-shadow: 0 15px 50px rgba(228, 0, 124, 0.7),
+              0 0 0 0 rgba(228, 0, 124, 0.9) !important;
+  animation: pulse-ring 2.5s cubic-bezier(0.455, 0.03, 0.515, 0.955) infinite !important;
+  z-index: 99999 !important;
+  border: 4px solid white !important;
+  cursor: pointer !important;
+  transition: all 0.4s ease !important;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 15px 50px rgba(228, 0, 124, 0.7),
+                0 0 0 0 rgba(228, 0, 124, 0.9);
+  }
+  50% {
+    box-shadow: 0 20px 60px rgba(228, 0, 124, 0.9),
+                0 0 0 30px rgba(228, 0, 124, 0);
+  }
+  100% {
+    box-shadow: 0 15px 50px rgba(228, 0, 124, 0.7),
+                0 0 0 0 rgba(228, 0, 124, 0);
+  }
+}
+
+.chatbot-icon:hover {
+  transform: scale(1.25) rotate(15deg) !important;
+  box-shadow: 0 20px 60px rgba(228, 0, 124, 0.9) !important;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 996px) {
+  .hero__title {
+    font-size: 3rem !important;
+  }
+
+  .hero__subtitle {
+    font-size: 1.5rem !important;
+  }
+
+  .button--secondary {
+    font-size: 1.1rem !important;
+    padding: 1rem 2.5rem !important;
+  }
+
+  .card__header {
+    font-size: 1.8rem !important;
+    padding: 2rem !important;
+  }
+}
+
+@media (max-width: 576px) {
+  .hero__title {
+    font-size: 2.2rem !important;
+    letter-spacing: -1px !important;
+  }
+
+  .hero__subtitle {
+    font-size: 1.2rem !important;
+  }
+
+  .button--secondary {
+    font-size: 1rem !important;
+    padding: 0.9rem 2rem !important;
+  }
+
+  .card__header {
+    font-size: 1.5rem !important;
+    padding: 1.5rem !important;
+  }
+
+  .chatbot-icon {
+    width: 60px !important;
+    height: 60px !important;
+    bottom: 25px !important;
+    right: 25px !important;
+  }
+}
